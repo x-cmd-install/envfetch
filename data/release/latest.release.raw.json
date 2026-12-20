@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1017320,
       "digest": null,
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2025-04-08T12:29:00Z",
       "updated_at": "2025-04-08T12:29:00Z",
       "browser_download_url": "https://github.com/ankddev/envfetch/releases/download/v2.1.2/envfetch-debian.deb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": null,
-      "download_count": 150,
+      "download_count": 151,
       "created_at": "2025-04-08T12:28:59Z",
       "updated_at": "2025-04-08T12:28:59Z",
       "browser_download_url": "https://github.com/ankddev/envfetch/releases/download/v2.1.2/envfetch-linux-amd64.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 3052032,
       "digest": null,
-      "download_count": 69,
+      "download_count": 70,
       "created_at": "2025-04-08T12:28:22Z",
       "updated_at": "2025-04-08T12:28:23Z",
       "browser_download_url": "https://github.com/ankddev/envfetch/releases/download/v2.1.2/envfetch-windows-amd64.exe"
